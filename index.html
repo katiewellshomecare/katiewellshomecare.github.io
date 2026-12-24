@@ -121,7 +121,7 @@
       <p class="direct-contact">
         Call us directly on <a href="tel:07895595651">07895 595651</a>, email <a href="mailto:gavjbrown77@gmail.com">gavjbrown77@gmail.com</a>, or fill in the form below:
       </p>
-      <form action="https://web3forms.com" method="POST">
+      <form id="quoteForm" method="POST">
         <input type="hidden" name="access_key" value="bf863c7a-1607-43ed-9c21-a01c8aed05b0">
         <input type="hidden" name="subject" value="New Website Quote Request - Katie Wells Homecare">
         <input type="text" name="name" placeholder="Your Name" required>
@@ -146,6 +146,10 @@
     <p>1 Peveril Drive, Riddings, Alfreton, Derbyshire, DE55 4AP</p>
     <p>Phone: <a href="tel:07895595651">07895 595651</a> • Email: <a href="mailto:gavjbrown77@gmail.com">gavjbrown77@gmail.com</a></p>
   </footer>
+
+  <script>
+    document.getElementById('quoteForm').action = 'https://' + 'https://web3forms.com' + '/submit';
+  </script>
 
 </body>
 </html>
